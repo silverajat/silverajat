@@ -62,9 +62,22 @@ Designed the rover's PDB v1, then PDB v2 end to end: a 4-layer high-current boar
 
 <br clear="right">
 
-**The LED controller, for real:** the strip around my pinboard synced to a song: build-up, one dark beat, then the drop.
+**Two of them, for real:**
 
-<a href="https://github.com/silverajat/ledctl"><img src="https://raw.githubusercontent.com/silverajat/ledctl/main/docs/images/demo_music.gif" alt="My LED controller lighting the strip around a pinboard in sync with a song: build-up, one dark beat, then the drop" width="640"></a>
+<table>
+<tr>
+<td width="57%" valign="top">
+<a href="https://github.com/silverajat/ledctl"><img src="https://raw.githubusercontent.com/silverajat/ledctl/main/docs/images/demo_music.gif" alt="My LED controller lighting the strip around a pinboard in sync with a song: build-up, one dark beat, then the drop" width="100%"></a>
+
+**LED controller:** the strip around my pinboard synced to a song: build-up, one dark beat, then the drop.
+</td>
+<td width="43%" valign="top">
+<a href="https://github.com/silverajat/lift-tracker"><img src="https://raw.githubusercontent.com/silverajat/lift-tracker/main/docs/images/demo_preacher_curl.gif" alt="A set of preacher curls filmed from the machine, with a rep counter ticking from 0 to 8 above a trace of the pod's forearm-turn signal" width="100%"></a>
+
+**Lift tracker:** one set of preacher curls. The counter and the trace are the pod's own recording of that set.
+</td>
+</tr>
+</table>
 
 ### Toolbox
 
