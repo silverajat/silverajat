@@ -1,6 +1,6 @@
 <img src="banner.png" alt="Copper layers of boards I designed: Mars Rover PDB v2, Zynq-7010 trading board, FPGA LED controller, nRF52 wrist pod" width="100%">
 
-### I design FPGA logic, the boards it runs on, and now chips
+### I design FPGA logic and the boards it runs on
 
 Second-year Electrical Engineering student at NUS. I write Verilog, verify it bit for bit against a software golden model, and design the boards it runs on. Everything in the banner above is a real copper layer from a board I laid out. In December 2026 I taped out my first chip.
 
@@ -75,7 +75,7 @@ Designed the rover's PDB v1, then PDB v2 end to end: a 4-layer high-current boar
 </tr>
 </table>
 
-**Two of them, for real:**
+Two of them running:
 
 <table>
 <tr>
